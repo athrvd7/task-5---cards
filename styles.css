@@ -1,0 +1,103 @@
+@font-face {
+    font-family: sarah;
+    src: url(./fonnts.com-substance-regular.otf);
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    font-family: sarah;
+    width: 100%;
+    height: 100%;
+    background-color: #f5f5f5;
+}
+#main{
+
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+}
+.card {
+    margin: 20px;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+
+    background-color: #f8f8f8;
+    box-shadow: 10px 10px 50px rgba(0, 0, 0, 0.092);
+    border-radius: 43px;
+    height: 480px;
+    width: 300px;
+}
+
+.card img {
+    margin-top: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+    width: 93%;
+    height: 55%;
+    border-radius: 37px;
+    object-fit: fill;
+}
+
+.name {
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+    margin-top: 10px;
+    margin-left: 35px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.ri-verified-badge-fill {
+    margin-left: 10px;
+    color: #45c545;
+    font-size: 25px;
+}
+.desc{
+    margin-left: 35px;
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+.desc p{
+    color: #7d7d7d;
+}
+.btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 35px;
+    gap: 10px;
+}
+.hire{
+    border: none;
+    background-color: #242422;
+    color: #ffffff;
+    padding: 15px 30px;
+    border-radius: 30px;
+}
+.email{
+    border: 2px solid #242422;
+    background-color: #ffffff;
+    color: #242422;
+    padding: 13px 25px;
+    border-radius: 30px;
+}
+.hire:hover{
+    border: 2px solid #242422;
+    background-color: #ffffff;
+    color: #242422;
+    cursor: pointer;
+}
+.email:hover{
+    background-color: #242422;
+    color: #ffffff;
+    cursor: pointer;
+}
